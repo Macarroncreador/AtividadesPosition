@@ -1,0 +1,41 @@
+
+.item1 {
+  position: sticky;
+  top: -100px;
+  left: 0;
+background-color: rgb(255, 255, 255);
+  height: 600px; 
+  width: 1000000px;
+  border: solid;
+  border-color: rgb(141, 217, 150);
+}
+.bloco{
+    height: 600px;
+    width: 6000px;
+    background-color: cornflowerblue;
+}
+.bloco2{
+    height: 600px;
+    width: 6000px;
+    background-color: rgb(237, 100, 100);
+}
+.bloco3{
+    height: 600px;
+    width: 6000px;
+    background-color: rgb(255, 173, 73);
+}
+.bloco4{
+    height: 600px;
+    width: 6000px;
+    background-color: rgb(116, 242, 128);
+}
+.bloco5{
+    height: 600px;
+    width: 6000px;
+    background-color: rgb(237, 223, 100);
+}
+.bloco6{
+    height: 600px;
+    width: 6000px;
+    background-color: rgb(255, 150, 246);
+}

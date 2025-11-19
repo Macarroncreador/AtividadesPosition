@@ -1,0 +1,38 @@
+
+.pai{
+    background-color: goldenrod;
+    width: 900px;
+    height: 900px;
+    position: relative;
+    left: 1000px;
+    top: 300px;
+    border-radius: 100%;
+}
+.filho {
+    width: 450px;
+    height: 450px;
+    background-color: gold;
+    position: absolute;
+    right: 60px;
+    bottom: 200px;
+    border-radius: 100%;
+}
+.zoi{
+    background-color: black;
+    width: 250px;
+    height: 250px;
+    position: absolute;
+    right: 140px;
+    bottom: 300px;
+    border-radius: 100%;
+
+}
+.brilho{
+    background-color: aliceblue;
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    right: 300px;
+    bottom: 400px;
+    border-radius: 100%; 
+}

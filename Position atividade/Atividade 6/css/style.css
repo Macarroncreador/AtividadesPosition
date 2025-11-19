@@ -1,0 +1,56 @@
+.cabecalho{
+    background-color: rgb(142, 240, 255);
+    width: 8000px;
+    height: 200px;
+    position: sticky;
+
+}
+.inicio a{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    text-decoration: none;
+    margin: 100px;
+    position: relative;
+    top: 70px;
+   left: -90px;
+   color: #000000;
+}
+.main{
+    background-color: rgb(206, 145, 255);
+    height: 20px;
+}
+.text{
+    background-color: rgb(175, 246, 168);
+    height: 800px;
+    width: 1500px;
+    margin-top: 100px;
+    position: absolute;
+    top: 200px;
+    bottom: -100px;
+}
+
+.img{
+    background-color: rgb(255, 159, 229);
+      height: 800px;
+      width: 1500px;
+      position: absolute;
+      top: 440px;
+      bottom: -100px;
+      margin-top: 100px;
+}
+.img2{
+    background-color: rgb(240, 255, 109);
+      height: 800px;
+      width: 1500px;
+      position: absolute;
+      bottom: -0;
+      margin-top: 100px;
+}
+.img3{
+    background-color: rgb(175, 159, 255);
+      height: 780px;
+      width: 1500px;
+      position: absolute;
+      bottom: -200px;
+      margin-top: 100px;
+}

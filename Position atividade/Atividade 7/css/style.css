@@ -1,0 +1,15 @@
+.tela{
+    background-color: rgba(245, 212, 113, 0.873);   
+}
+.item1{
+    background-color: rgba(165, 42, 42, 0.531);
+    width: 1000px;
+    height: 1000px;
+    position: fixed;
+    bottom: 100px;
+}
+.item2{
+  width: 1000px;
+    height: 1000px;  
+
+}

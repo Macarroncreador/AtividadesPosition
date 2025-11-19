@@ -1,0 +1,39 @@
+.caixa {
+    width: 500px;
+    height: 500px;
+    border: 10px solid plum;
+    margin: 50px;
+}
+
+.item1{
+    background-color: mediumpurple;
+    width: 250px;
+    height: 250px;;
+}
+.item2{
+    background-color: deepskyblue;
+    position: relative;
+    top: 0px;
+    left: 250px;
+    height: 250px;
+    width: 250px;
+}
+.item3{
+    background-color: rgb(113, 228, 223);
+    position: relative;
+    top: -500px;
+    left: 250px;
+    height: 250px;
+    width: 250px;
+
+} 
+.item4{
+    background-color: rgb(255, 249, 140);
+    position: relative;
+    top: -500px;
+    right: 0px ;
+    height: 250px;
+    width: 250px;
+
+} 
+
